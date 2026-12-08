@@ -1,5 +1,5 @@
 # mHAT-V2
-SX1255 TMO mini-HAT with BPF
+SX1255 TMO mini-HAT
 
 # Changes to this V2.1:
 - Changed TX bandpass filter with lowpass filter.
