@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "mHAT V2")
-		(date "2026-06-11")
-		(rev "V2.0")
+		(date "2026-12-08")
+		(rev "V2.1")
 		(company "Z32IT")
 	)
 	(lib_symbols
@@ -3845,17 +3845,14 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "RF_Filter:B3715"
-			(pin_names
-				(hide yes)
-			)
+		(symbol "RF_Filter:LFCN-490"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "X"
-				(at 5.08 7.62 0)
+			(property "Reference" "FL"
+				(at 0 10.795 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3864,8 +3861,8 @@
 					)
 				)
 			)
-			(property "Value" "B3715"
-				(at -2.54 7.62 0)
+			(property "Value" "LFCN-490"
+				(at 0 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3874,7 +3871,18 @@
 					)
 				)
 			)
-			(property "Footprint" "Filter:Filter_SAW_Epcos_DCC6C_3x3mm"
+			(property "Footprint" "Filter:Filter_Mini-Circuits_FV1206"
+				(at 0 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.minicircuits.com/pdfs/LFCN-490+.pdf"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3885,7 +3893,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.mouser.de/datasheet/2/842/epcos16633_1-2300371.pdf"
+			(property "Description" "490MHz 50 Ohm Passive Low Pass Filter, FV1206"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3896,7 +3904,7 @@
 					)
 				)
 			)
-			(property "Description" "Bandpass Filter, 869MHz, SAW filter 6-pin"
+			(property "ki_keywords" "Mini-Circuits low pass filter"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3907,7 +3915,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "SAW Filter 869 bandpass"
+			(property "ki_fp_filters" "Filter*Mini?Circuits*FV1206*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3918,21 +3926,10 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "Filter*SAW*DCC6C*3x3mm*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "B3715_1_1"
+			(symbol "LFCN-490_0_1"
 				(rectangle
-					(start -6.35 6.35)
-					(end 6.35 -6.35)
+					(start -7.62 7.62)
+					(end 7.62 -7.62)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -3941,33 +3938,9 @@
 						(type background)
 					)
 				)
-				(polyline
-					(pts
-						(xy -2.54 1.27) (xy 2.54 3.81)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.54 -3.81) (xy 2.54 -1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
 				(arc
-					(start -2.54 2.54)
-					(mid -1.27 3.8045)
+					(start -3.81 2.54)
+					(mid -1.905 3.5595)
 					(end 0 2.54)
 					(stroke
 						(width 0.254)
@@ -3978,9 +3951,21 @@
 					)
 				)
 				(arc
-					(start -2.54 0)
-					(mid -1.27 1.2645)
-					(end 0 0)
+					(start -3.81 -1.27)
+					(mid -1.905 -0.2505)
+					(end 0 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy 1.27 3.81)
+					)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -3990,20 +3975,8 @@
 					)
 				)
 				(arc
-					(start -2.54 -2.54)
-					(mid -1.27 -1.2755)
-					(end 0 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 2.54 2.54)
-					(mid 1.27 1.2755)
+					(start 3.81 2.54)
+					(mid 1.905 1.5205)
 					(end 0 2.54)
 					(stroke
 						(width 0.254)
@@ -4014,9 +3987,9 @@
 					)
 				)
 				(arc
-					(start 2.54 0)
-					(mid 1.27 -1.2645)
-					(end 0 0)
+					(start 3.81 -1.27)
+					(mid 1.905 -2.2895)
+					(end 0 -1.27)
 					(stroke
 						(width 0.254)
 						(type default)
@@ -4025,22 +3998,12 @@
 						(type none)
 					)
 				)
-				(arc
-					(start 2.54 -2.54)
-					(mid 1.27 -3.8045)
-					(end 0 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin power_in line
-					(at -5.08 -10.16 90)
-					(length 3.81)
-					(name "GND"
+			)
+			(symbol "LFCN-490_1_1"
+				(pin passive line
+					(at -10.16 0 0)
+					(length 2.54)
+					(name "IN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4055,10 +4018,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at -10.16 0 0)
-					(length 3.81)
-					(name "IN"
+				(pin passive line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "GND"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4074,10 +4037,9 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -10.16 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "OUT"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4093,8 +4055,8 @@
 					)
 				)
 				(pin passive line
-					(at -5.08 -10.16 90)
-					(length 3.81)
+					(at 0 -10.16 90)
+					(length 2.54)
 					(hide yes)
 					(name "GND"
 						(effects
@@ -4104,43 +4066,6 @@
 						)
 					)
 					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin output line
-					(at 10.16 0 180)
-					(length 3.81)
-					(name "OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -5.08 -10.16 90)
-					(length 3.81)
-					(hide yes)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7432,7 +7357,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 45.72) (xy 189.23 50.8)
+			(xy 184.15 45.72) (xy 184.15 50.8)
 		)
 		(stroke
 			(width 0)
@@ -9663,6 +9588,119 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:L_Small")
+		(at 247.65 60.96 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "05f1ed6a-5af1-4305-a79a-5d6c3ef0a08a")
+		(property "Reference" "L3"
+			(at 247.65 55.88 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "39n"
+			(at 247.65 58.42 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
+			(at 247.65 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 247.65 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 247.65 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 247.65 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Product Number" "LQW18AS39NG00D"
+			(at 247.65 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "490-LQW18AS39NG00DCT-ND"
+			(at 247.65 60.96 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9d03d6c3-4fb9-4ec2-bfcb-189059a7281e")
+		)
+		(pin "2"
+			(uuid "ac204b52-2b15-43e7-b39a-447f74fab703")
+		)
+		(instances
+			(project "mHAT V2"
+				(path "/5946dd4e-fab1-4214-b6c7-4fabd0e98d1f"
+					(reference "L3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 218.44 88.9 0)
 		(mirror y)
@@ -10318,6 +10356,124 @@
 		)
 	)
 	(symbol
+		(lib_id "RF_Filter:LFCN-490")
+		(at 184.15 60.96 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "12fff2cd-ab6d-4a59-9864-3b9a3e2ffa5c")
+		(property "Reference" "FL1"
+			(at 189.992 47.752 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LFCN-490"
+			(at 190.754 51.054 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Filter:Filter_Mini-Circuits_FV1206"
+			(at 184.15 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 184.15 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Mini-Circuits"
+			(at 184.15 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Product Number" "LFCN-490+"
+			(at 184.15 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "3157-LFCN-490+CT-ND"
+			(at 184.15 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "c9239830-e026-47b1-a657-fa6a73a028bc")
+		)
+		(pin "3"
+			(uuid "a3dfbd83-8e14-4abf-a862-ee032f126c25")
+		)
+		(pin "2"
+			(uuid "f3b766a7-f57a-4cd5-9f07-12178887193c")
+		)
+		(pin "1"
+			(uuid "38e5d70d-1071-4a8c-98d3-7878f78e6455")
+		)
+		(instances
+			(project "mHAT V2"
+				(path "/5946dd4e-fab1-4214-b6c7-4fabd0e98d1f"
+					(reference "FL1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 173.99 105.41 180)
 		(unit 1)
@@ -10430,119 +10586,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:L_Small")
-		(at 242.57 66.04 0)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1a131be2-0743-4cd8-ab3e-073c5678e33b")
-		(property "Reference" "L2"
-			(at 245.11 64.77 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "82n"
-			(at 245.11 67.31 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
-			(at 242.57 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 242.57 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Wire Wound"
-			(at 242.57 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Johanson Technology Inc."
-			(at 242.57 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Product Number" "LRC0603CJ82NGV001T"
-			(at 242.57 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "712-LRC0603CJ82NGV001TCT-ND"
-			(at 242.57 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bd9f39b5-4260-4c32-8692-01bcfdd3daae")
-		)
-		(pin "2"
-			(uuid "e7b77709-84a9-4978-86d9-6896e640f492")
-		)
-		(instances
-			(project "mHAT V2"
-				(path "/5946dd4e-fab1-4214-b6c7-4fabd0e98d1f"
-					(reference "L2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small")
 		(at 185.42 121.92 270)
 		(unit 1)
@@ -10552,9 +10595,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "1e3fcfe4-9805-4f09-a4a6-61e78be5c667")
+		(uuid "1f53d661-7bb7-4593-81a6-5a6ed2155a01")
 		(property "Reference" "R3"
-			(at 186.182 119.634 0)
+			(at 186.182 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10564,7 +10607,7 @@
 			)
 		)
 		(property "Value" "1R"
-			(at 184.658 119.634 0)
+			(at 184.404 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10573,7 +10616,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
 			(at 185.42 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -10606,7 +10649,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Vishay Dale"
+		(property "Manufacturer" "Panasonic Industry"
 			(at 185.42 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -10617,7 +10660,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Product Number" "RCC04021R00FKED"
+		(property "Manufacturer Product Number" "ERJ-3BQF1R0V"
 			(at 185.42 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -10628,7 +10671,7 @@
 				)
 			)
 		)
-		(property "Part Number" "541-RCC04021R00FKEDCT-ND"
+		(property "Part Number" "P17371CT-ND"
 			(at 185.42 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -10640,10 +10683,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "5a2154e7-0407-47a9-af79-68ab025472d0")
+			(uuid "4dd6a4a6-bbc1-44c5-8e40-716e5100410a")
 		)
 		(pin "2"
-			(uuid "52a84ebd-b132-4d18-84b9-ba41212e1618")
+			(uuid "340031a6-b3c4-48a8-97d7-248c777cba26")
 		)
 		(instances
 			(project "mHAT V2"
@@ -11673,119 +11716,6 @@
 			(project "mHAT V2"
 				(path "/5946dd4e-fab1-4214-b6c7-4fabd0e98d1f"
 					(reference "R13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:L_Small")
-		(at 247.65 60.96 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2da17e62-a2ed-4085-a7c1-fca2f51ca339")
-		(property "Reference" "L3"
-			(at 247.65 55.88 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "39n"
-			(at 247.65 58.42 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
-			(at 247.65 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 247.65 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Wire Wound"
-			(at 247.65 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Johanson Technology Inc."
-			(at 247.65 60.96 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Product Number" "LRC0603CJ39NGV001T"
-			(at 247.65 60.96 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "712-LRC0603CJ39NGV001TCT-ND"
-			(at 247.65 60.96 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9a9fa712-4196-42a0-b969-de614f446b32")
-		)
-		(pin "2"
-			(uuid "13c564b4-3036-4fdb-8e01-e3f7fb2c4a74")
-		)
-		(instances
-			(project "mHAT V2"
-				(path "/5946dd4e-fab1-4214-b6c7-4fabd0e98d1f"
-					(reference "L3")
 					(unit 1)
 				)
 			)
@@ -12842,142 +12772,6 @@
 			(project "mHAT V2"
 				(path "/5946dd4e-fab1-4214-b6c7-4fabd0e98d1f"
 					(reference "#PWR02")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "RF_Filter:B3715")
-		(at 184.15 60.96 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3c8f36ad-fb0b-4884-ad99-463f9746cc70")
-		(property "Reference" "X2"
-			(at 184.15 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "TA2490A"
-			(at 184.15 72.39 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Filter:Filter_SAW_Epcos_DCC6C_3x3mm"
-			(at 184.15 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 184.15 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Bandpass Filter, 440MHz, BW-2MHz"
-			(at 184.15 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "TAI-SAW TECHNOLOGY"
-			(at 184.15 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Product Number" "TA2490A"
-			(at 184.15 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "TA2490A"
-			(at 184.15 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Aliexpress link" "https://www.aliexpress.com/item/1005011831747244.html?pdp_ext_f=%7B%22sku_id%22%3A%2212000056722939672%22%7D&sourceType=1&spm=a2g0o.wish-manage-home.0.0"
-			(at 184.15 60.96 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "c31abc06-63ed-4a68-b734-1c18080222bd")
-		)
-		(pin "1"
-			(uuid "508dd160-50ff-43c2-a3a9-431290c8bad3")
-		)
-		(pin "5"
-			(uuid "67756c80-9375-4dbe-b55d-f871f76ab2f6")
-		)
-		(pin "6"
-			(uuid "0c5e660a-58e9-4f2a-a8c4-27e02733d9c8")
-		)
-		(pin "3"
-			(uuid "48205eb9-7234-4497-b357-15e67ac6f8e4")
-		)
-		(pin "2"
-			(uuid "5e0546b4-b98f-4658-9962-e304269a49c4")
-		)
-		(instances
-			(project "mHAT V2"
-				(path "/5946dd4e-fab1-4214-b6c7-4fabd0e98d1f"
-					(reference "X2")
 					(unit 1)
 				)
 			)
@@ -14397,6 +14191,125 @@
 		)
 	)
 	(symbol
+		(lib_id "Transistor_FET:BSS84")
+		(at 173.99 96.52 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "60c04f61-2777-415c-8e75-c94fb69ab561")
+		(property "Reference" "Q1"
+			(at 178.308 88.392 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DMP1045U"
+			(at 178.816 90.678 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 172.085 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.diodes.com/datasheet/download/DMP1045U.pdf"
+			(at 170.18 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "P-Channel 12 V 2.6A (Ta) 530mW"
+			(at 173.99 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Diodes Incorporated"
+			(at 173.99 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Product Number" "DMP1045UQ-7"
+			(at 173.99 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey Part Number" "31-DMP1045UQ-7CT-ND"
+			(at 173.99 96.52 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9d8be364-4167-468f-9a7c-9bc612c8f7b3")
+		)
+		(pin "2"
+			(uuid "e66c7d28-23dc-48b1-ab1a-57b0d6b04878")
+		)
+		(pin "3"
+			(uuid "4e059632-b955-44ad-9ad2-52b800d2b10c")
+		)
+		(instances
+			(project "mHAT V2"
+				(path "/5946dd4e-fab1-4214-b6c7-4fabd0e98d1f"
+					(reference "Q1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "RF_Filter:TA0970B")
 		(at 273.05 60.96 180)
 		(unit 1)
@@ -15073,118 +14986,6 @@
 			(project "mHAT V2"
 				(path "/5946dd4e-fab1-4214-b6c7-4fabd0e98d1f"
 					(reference "R37")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Small")
-		(at 226.06 165.1 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7155607d-d2bd-46a4-b93f-ef4305252a0f")
-		(property "Reference" "R4"
-			(at 228.6 165.354 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "1R"
-			(at 228.6 163.322 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder"
-			(at 226.06 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 226.06 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 221.996 162.306 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Vishay Dale"
-			(at 226.06 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Product Number" "RCC04021R00FKED"
-			(at 226.06 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "541-RCC04021R00FKEDCT-ND"
-			(at 226.06 165.1 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "01b2461f-c889-44a1-bfd2-63cc252e6c5a")
-		)
-		(pin "2"
-			(uuid "4cb191ac-3aa0-49f4-80d1-8446bd0b360f")
-		)
-		(instances
-			(project "mHAT V2"
-				(path "/5946dd4e-fab1-4214-b6c7-4fabd0e98d1f"
-					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -18790,6 +18591,119 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:L_Small")
+		(at 242.57 66.04 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c240db1f-f6b9-4ca6-a145-542397dc063e")
+		(property "Reference" "L2"
+			(at 245.11 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "82n"
+			(at 245.11 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
+			(at 242.57 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 242.57 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 242.57 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata Electronics"
+			(at 242.57 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Product Number" "LQW18AS82NG00D"
+			(at 242.57 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "490-LQW18AS82NG00DCT-ND"
+			(at 242.57 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fbfd1e8f-221f-42a5-9c80-e8536fbfd3d4")
+		)
+		(pin "2"
+			(uuid "112a6987-8f17-4cae-a50c-f64c4b513357")
+		)
+		(instances
+			(project "mHAT V2"
+				(path "/5946dd4e-fab1-4214-b6c7-4fabd0e98d1f"
+					(reference "L2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_Small")
 		(at 180.34 229.87 270)
 		(unit 1)
@@ -19421,118 +19335,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Small")
-		(at 158.75 93.98 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c9fdaad0-af8f-4c62-848e-1864e03bb41a")
-		(property "Reference" "R31"
-			(at 159.512 91.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Value" "1R"
-			(at 157.734 91.44 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1 1)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 158.75 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 158.75 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 155.956 98.044 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Vishay Dale"
-			(at 158.75 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Product Number" "CRCW06031R00FKEA"
-			(at 158.75 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "541-1.00HHCT-ND"
-			(at 158.75 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e296441d-cd7d-4fc3-bec4-520d825ab45b")
-		)
-		(pin "2"
-			(uuid "73a27d3b-eef6-424d-9dd3-c088ef6f4715")
-		)
-		(instances
-			(project "mHAT V2"
-				(path "/5946dd4e-fab1-4214-b6c7-4fabd0e98d1f"
-					(reference "R31")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "PCM_SparkFun-RF:U.FL")
 		(at 154.94 60.96 0)
 		(mirror y)
@@ -19642,6 +19444,118 @@
 			(project "mHAT V2"
 				(path "/5946dd4e-fab1-4214-b6c7-4fabd0e98d1f"
 					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 226.06 165.1 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ce36a2c3-6d7a-432a-907a-01d5eddcf56f")
+		(property "Reference" "R4"
+			(at 228.6 165.862 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "1R"
+			(at 228.6 164.084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 226.06 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 221.996 162.306 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Panasonic Industry"
+			(at 226.06 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer Product Number" "ERJ-3BQF1R0V"
+			(at 226.06 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Part Number" "P17371CT-ND"
+			(at 226.06 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fb37d183-6539-4c43-8dba-b7bac8e2f4de")
+		)
+		(pin "2"
+			(uuid "3ff4bde0-489b-4636-9568-37f533060503")
+		)
+		(instances
+			(project "mHAT V2"
+				(path "/5946dd4e-fab1-4214-b6c7-4fabd0e98d1f"
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -20549,7 +20463,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 189.23 45.72 180)
+		(at 184.15 45.72 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20560,7 +20474,7 @@
 		(fields_autoplaced yes)
 		(uuid "e680b2a9-c59d-4b5c-9138-468e75e6e96c")
 		(property "Reference" "#PWR044"
-			(at 189.23 39.37 0)
+			(at 184.15 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20571,7 +20485,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 191.77 44.4499 0)
+			(at 186.69 44.4499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20582,7 +20496,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 189.23 45.72 0)
+			(at 184.15 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20593,7 +20507,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 189.23 45.72 0)
+			(at 184.15 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20604,7 +20518,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 189.23 45.72 0)
+			(at 184.15 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20930,9 +20844,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_FET:BSS84")
-		(at 173.99 96.52 270)
-		(mirror x)
+		(lib_id "Device:R_Small")
+		(at 158.75 93.98 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20940,42 +20853,40 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "f0e3f4c5-d30c-477a-a3bb-60b9bf42cdfe")
-		(property "Reference" "Q1"
-			(at 178.308 97.536 90)
+		(uuid "ef5bfbac-f3ec-47c3-a200-4b6b5ef979c7")
+		(property "Reference" "R31"
+			(at 159.512 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 			)
 		)
-		(property "Value" "BSS84"
-			(at 178.308 99.822 90)
+		(property "Value" "1R"
+			(at 157.734 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 172.085 91.44 0)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 158.75 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
-					(italic yes)
 				)
-				(justify left)
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 91.44 0)
+			(at 158.75 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20983,11 +20894,10 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Description" ""
-			(at 173.99 96.52 0)
+			(at 155.956 98.044 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20997,8 +20907,8 @@
 				)
 			)
 		)
-		(property "Manufacturer" "MDD"
-			(at 173.99 96.52 90)
+		(property "Manufacturer" "Panasonic Industry"
+			(at 158.75 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21008,8 +20918,8 @@
 				)
 			)
 		)
-		(property "Manufacturer Product Number" "BSS84"
-			(at 173.99 96.52 90)
+		(property "Manufacturer Product Number" "ERJ-3BQF1R0V"
+			(at 158.75 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21019,8 +20929,8 @@
 				)
 			)
 		)
-		(property "Part Number" "3372-BSS84TR-ND"
-			(at 173.99 96.52 90)
+		(property "Part Number" "P17371CT-ND"
+			(at 158.75 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21029,20 +20939,17 @@
 					(size 1.27 1.27)
 				)
 			)
-		)
-		(pin "2"
-			(uuid "56a1a4b5-b7a2-4789-a5e6-204cdfe3fe3f")
-		)
-		(pin "3"
-			(uuid "cc2795d0-7b25-4a3f-ada2-0b091d06e066")
 		)
 		(pin "1"
-			(uuid "5e4b14d5-f7dd-449a-b773-5764b74e18c5")
+			(uuid "0212588b-e3b0-4fe9-94ba-5d7381f20902")
+		)
+		(pin "2"
+			(uuid "e4cd56c6-8a3e-4e2e-84a1-684007870e0f")
 		)
 		(instances
 			(project "mHAT V2"
 				(path "/5946dd4e-fab1-4214-b6c7-4fabd0e98d1f"
-					(reference "Q1")
+					(reference "R31")
 					(unit 1)
 				)
 			)
